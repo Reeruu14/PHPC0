@@ -1,0 +1,51 @@
+============================================================
+TRAINING SUMMARY
+============================================================
+
+MODEL
+Scenario         : YOLO11n_L0_P2
+Model YAML       : /kaggle/working/yolo11n-P2-pinwheel.yaml
+Data YAML        : /kaggle/working/data.yaml
+Epoch maksimum   : 100
+Epoch dijalankan : 100
+Batch size       : 1
+Image size       : 640
+Optimizer        : AdamW
+Learning rate    : 0.001
+Pretrained       : False
+
+REPRODUCIBILITY
+Seed             : 42
+Deterministic    : True
+Cache            : False
+Workers          : 2
+AMP              : True
+
+EVALUATION
+Max detections   : 3000
+Confidence       : 0.001
+NMS IoU          : 0.7
+Train metrics    : train_metrics.csv
+Train eval       : EMA if available, no augmentation, FP32
+
+TIME
+Start            : 2026-09-18 15:02:04.024327
+Finish           : 2026-09-18 16:19:55.261891
+Total            : 4671.24 detik
+Total            : 77.85 menit
+Total mencakup training dan seluruh evaluasi.
+Average epoch    : 22.61 detik
+Fastest epoch    : 21.19 detik
+Slowest epoch    : 31.89 detik
+Durasi epoch di atas belum mencakup evaluasi.
+
+ENVIRONMENT
+Python           : 3.12.13
+PyTorch          : 2.10.0+cu128
+CUDA             : 12.8
+cuDNN            : 91002
+GPU              : Tesla T4
+Ultralytics      : 8.4.92
+Package path     : /kaggle/input/models/fakhrellaz/ultralytics-pconv/pytorch/default/1/ultralytics/__init__.py
+
+Training completed successfully.
