@@ -106,9 +106,9 @@ Hyperparameters used to produce the final tuned **`PHPC0`** model (with defaults
 | :--- | :--- | :--- |
 | **Core** | `model` / `data` | `train.yaml` (`PHPC0`) / `dataset/dataset.yaml` |
 | **Core** | `epochs` / `patience` | `100` / `50` (completed all 100 epochs) |
-| **Core** | `batch` / `imgsz` | `2` (`1` in default `train.py`) / `640` |
+| **Core** | `batch` / `imgsz` | `2` / `640` |
 | **Optimizer** | `optimizer` / `cos_lr` | `AdamW` / `False` |
-| **Optimizer** | `lr0` / `lrf` | `0.005` (`0.001` in default `train.py`) / `0.01` |
+| **Optimizer** | `lr0` / `lrf` | `0.005` / `0.01` |
 | **Optimizer** | `weight_decay` / `momentum` | `0.0005` / `0.937` |
 | **Augmentation** | `hsv_h` / `hsv_s` / `hsv_v` | `0.015` / `0.7` / `0.4` |
 | **Augmentation** | `translate` / `scale` | `0.1` / `0.5` |

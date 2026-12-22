@@ -11,7 +11,7 @@ Epoch dijalankan : 100
 Batch size       : 2
 Image size       : 640
 Optimizer        : AdamW
-Learning rate    : 0.001
+Learning rate    : 0.005 (corrected, see args.yaml; the script printed 0.001)
 Pretrained       : False
 
 REPRODUCIBILITY

@@ -77,12 +77,12 @@ def main():
         # Training
         epochs=100,
         patience=50,
-        batch=1,
+        batch=2,
         imgsz=640,
 
         # Optimizer
         optimizer="AdamW",
-        lr0=0.001,
+        lr0=0.005,
         lrf=0.01,
         weight_decay=0.0005,
 
@@ -168,10 +168,10 @@ def main():
         f.write("--------------------------------------------\n")
         f.write(f"Model           : yolo11n-P2-pinwheel\n")
         f.write(f"Epoch           : 100\n")
-        f.write(f"Batch Size      : 1\n")
+        f.write(f"Batch Size      : 2\n")
         f.write(f"Image Size      : 640\n")
         f.write(f"Optimizer       : AdamW\n")
-        f.write(f"Learning Rate   : 0.001\n\n")
+        f.write(f"Learning Rate   : 0.005\n\n")
 
         f.write("TIME\n")
         f.write("--------------------------------------------\n")
