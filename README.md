@@ -18,7 +18,18 @@ Trained for **100 epochs** from scratch (`batch=2`, `lr0=0.005`, `AdamW`, `imgsz
 - **Training time (100 epochs, Tesla T4):** `3,539.68 s` (`58.99 min`) total (incl. evaluation) — avg. **`16.72 s/epoch`** (fastest `14.58 s`, slowest `27.12 s`).
 - **Inference breakdown (Test, RTX 4060 Laptop GPU, `batch=16`):** Pre-process `3.98 ms` · Inference `46.34 ms` · Post-process `47.16 ms`.
 - **Peak loss convergence (Ep 100):** Train `box=1.8210`, `cls=1.0331`, `dfl=1.0337` · Val `box=1.6083`, `cls=0.9143`, `dfl=0.9826`.
-- **Improvement over standard YOLO11n baseline** (`2.59M` params, `6.44` GFLOPs, Test mAP@50 `0.5893`, mAP@50-95 `0.1942`): **`-24.8%` parameters**, **`+0.2512` (`+42.6%`) Test mAP@50**, and **`+0.2292` (`+118.0%`) Test mAP@50-95**.
+- **Comparison with the standard YOLO11n baseline:** see the table below.
+
+### Comparison with YOLO11n (Test split)
+
+| Model | `batch` / `lr0` | Parameters | mAP@50 | mAP@50-95 |
+| :--- | :--- | ---: | ---: | ---: |
+| YOLO11n baseline | `1` / `0.001` | `2,590,035` | `0.5893` | `0.1942` |
+| `PHPC0` before tuning | `1` / `0.001` | `1,948,139` | `0.6594` | `0.2571` |
+| **`PHPC0` after tuning (GS6, this repository)** | `2` / `0.005` | `1,948,139` | **`0.8405`** | **`0.4234`** |
+
+- **Same settings (effect of the architecture):** `-24.8%` parameters, `+0.0701` (`+11.9%`) mAP@50 and `+0.0629` (`+32.4%`) mAP@50-95 over the baseline.
+- **After hyperparameter tuning:** GS6 is the best `PHPC0` model. The baseline in this table uses the `1` / `0.001` settings, so the GS6 result should not be read as the effect of the architecture alone.
 
 > *\*Test latency measured on NVIDIA GeForce RTX 4060 Laptop GPU.*  
 > *\*\*Peak Val mAP@50 was `0.8865` at epoch 91 (`mAP@50-95: 0.4412`, `P: 0.8601`, `R: 0.8452`). The table reports epoch 100, selected by Ultralytics fitness (`0.1 × mAP50 + 0.9 × mAP50-95`).*
