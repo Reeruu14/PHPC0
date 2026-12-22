@@ -1,7 +1,7 @@
 # 🧪 YOLO Model Test Evaluation Report
-Generated on: **2026-09-20 05:14:36**  
-Run Directory: `C:\document\SKRIPSI\pinwheel-uav-yolo12\HASIL_BARU\PHPC1`  
-Model Weights Evaluated: `C:\document\SKRIPSI\pinwheel-uav-yolo12\HASIL_BARU\PHPC1\weights\best.pt`  
+Generated on: **2026-09-20 20:00:43**  
+Run Directory: `C:\document\SKRIPSI\pinwheel-uav-yolo12\HYPERTUNING\GS6`  
+Model Weights Evaluated: `C:\document\SKRIPSI\pinwheel-uav-yolo12\HYPERTUNING\GS6\weights\best.pt`  
 
 ---
 
@@ -20,28 +20,28 @@ Model Weights Evaluated: `C:\document\SKRIPSI\pinwheel-uav-yolo12\HASIL_BARU\PHP
 ## 🏆 Overall Test Performance Metrics
 | Metric | Score (Decimal) | Percentage |
 | --- | --- | --- |
-| **mAP@50** | `0.65939` | **65.94%** |
-| **mAP@50-95** | `0.25708` | **25.71%** |
-| **Precision (P)** | `0.64450` | **64.45%** |
-| **Recall (R)** | `0.65330` | **65.33%** |
-| **F1-Score** | `0.64887` | **64.89%** |
+| **mAP@50** | `0.84053` | **84.05%** |
+| **mAP@50-95** | `0.42339` | **42.34%** |
+| **Precision (P)** | `0.80184` | **80.18%** |
+| **Recall (R)** | `0.77625` | **77.63%** |
+| **F1-Score** | `0.78884` | **78.88%** |
 
 ## 🏷️ Class-wise Test Performance
 | Class ID | Class Name | Precision | Recall | F1-Score | mAP@50 | mAP@50-95 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0 | **ship** | `0.64450` | `0.65330` | `0.64887` | `0.65939` | `0.25708` |
+| 0 | **ship** | `0.80184` | `0.77625` | `0.78884` | `0.84053` | `0.42339` |
 
 ## ⚡ Inference Speed & Latency Benchmarks
 | Pipeline Stage | Time per Image (ms) |
 | --- | --- |
-| **Pre-process** | 2.70 ms |
-| **Inference** | 42.18 ms |
-| **Post-process** | 49.48 ms |
-| **Total Latency** | **94.36 ms** |
-| **Throughput** | **10.60 FPS** |
+| **Pre-process** | 3.98 ms |
+| **Inference** | 46.34 ms |
+| **Post-process** | 47.16 ms |
+| **Total Latency** | **97.48 ms** |
+| **Throughput** | **10.26 FPS** |
 
 ## 📁 Saved Artifacts & Plots
-Evaluation results and plots are saved in directory: `C:\document\SKRIPSI\pinwheel-uav-yolo12\HASIL_BARU\PHPC1\test_eval`
+Evaluation results and plots are saved in directory: `C:\document\SKRIPSI\pinwheel-uav-yolo12\HYPERTUNING\GS6\test_eval`
 - 📊 **Confusion Matrix:** `test_eval/confusion_matrix.png`
 - 📈 **Precision-Recall Curve:** `test_eval/PR_curve.png`
 - 📈 **F1 Curve:** `test_eval/F1_curve.png`

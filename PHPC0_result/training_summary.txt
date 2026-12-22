@@ -8,7 +8,7 @@ Model YAML       : /kaggle/working/yolo11n-P2-pinwheel.yaml
 Data YAML        : /kaggle/working/data.yaml
 Epoch maksimum   : 100
 Epoch dijalankan : 100
-Batch size       : 1
+Batch size       : 2
 Image size       : 640
 Optimizer        : AdamW
 Learning rate    : 0.001
@@ -29,14 +29,14 @@ Train metrics    : train_metrics.csv
 Train eval       : EMA if available, no augmentation, FP32
 
 TIME
-Start            : 2026-09-18 15:02:04.024327
-Finish           : 2026-09-18 16:19:55.261891
-Total            : 4671.24 detik
-Total            : 77.85 menit
+Start            : 2026-09-18 17:33:43.982268
+Finish           : 2026-09-18 18:32:43.664086
+Total            : 3539.68 detik
+Total            : 58.99 menit
 Total mencakup training dan seluruh evaluasi.
-Average epoch    : 22.61 detik
-Fastest epoch    : 21.19 detik
-Slowest epoch    : 31.89 detik
+Average epoch    : 16.72 detik
+Fastest epoch    : 14.58 detik
+Slowest epoch    : 27.12 detik
 Durasi epoch di atas belum mencakup evaluasi.
 
 ENVIRONMENT
