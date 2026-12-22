@@ -78,7 +78,6 @@ Trained for **100 epochs** from scratch (`batch=2`, `lr0=0.005`, `AdamW`, `imgsz
 
 - Custom module **`PConv`** (`ultralytics/nn/modules/APConv.py`) applies four asymmetric zero-padding operations (`nn.ZeroPad2d`), horizontal `(1, k)` and vertical `(k, 1)` convolutions concatenated with `torch.cat`, and compression via `Conv(2×2, stride=1)`.
 - No custom loss function modifications were made; `PConv` (along with `APBottleneck`, `APC2f`, `APC3`, `APC3k`, `APC3k2`) is exported in `ultralytics/nn/modules/__init__.py` and registered in `ultralytics/nn/tasks.py` (`parse_model`).
-- *Note:* The comment on the last line of `train.yaml` still reads `# Detect(P3, P4, P5)`, while the actual output strides of `best.pt` are **`[4.0, 8.0, 16.0]` (P2, P3, P4)**.
 
 ---
 

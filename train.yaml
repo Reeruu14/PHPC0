@@ -47,4 +47,4 @@ head:
   - [[-1, 13], 1, Concat, [1]] # cat 
   - [-1, 2, C3k2, [512, True]] # 25 
 
-  - [[19, 22, 25], 1, Detect, [nc]] # Detect(P3, P4, P5)
+  - [[19, 22, 25], 1, Detect, [nc]] # Detect(P2, P3, P4)

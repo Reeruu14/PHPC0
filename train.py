@@ -121,6 +121,7 @@ def main():
         pretrained=True,
         verbose=True,
         val=True,
+        max_det=3000,
         plots=True,
         save=True,
         save_period=10,
